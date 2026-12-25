@@ -1,4 +1,4 @@
-<a href="https://eyadzein.vercel.app"><img src="assets/header.svg" width="100%" alt="Eyad Zein. I write code and cut video. Software engineering student at GUC, co-founder of AuraCode and Darsify."></a>
+<a href="https://eyadzein.vercel.app"><img src="assets/header.svg" width="100%" alt="Eyad Zein. I write code and cut videos. Software engineering student at GUC, co-founder of AuraCode and Darsify."></a>
 
 <p align="center">
   <a href="https://eyadzein.vercel.app"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
